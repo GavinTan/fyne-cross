@@ -12,7 +12,7 @@ import (
 )
 
 const (
-	darwinSDKExtractImage  = "fyneio/fyne-cross-images:darwin-sdk-extractor"
+	darwinSDKExtractImage  = "yyxx/fyne-cross-images:darwin-sdk-extractor"
 	darwinSDKExtractOutDir = "SDKs"
 	darwinSDKExtractScript = "darwin-sdk-extractor.sh"
 )

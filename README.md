@@ -39,7 +39,7 @@ Supported targets are:
 
 ## Requirements
 
-- go >= 1.25
+- go >= 1.19
 - docker
 
 ### Installation
